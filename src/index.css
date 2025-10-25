@@ -1,0 +1,25 @@
+/* Tailwind imports */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+@import "tailwindcss";
+:root {
+  --teal: #4cc9fe;
+  --text: #0a2c4e;
+}
+body {
+  overflow-x: hidden;
+  font-family: "Inter", sans-serif;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  content: "next";
+  color: #0a2c4e !important;
+}
+@media screen and (max-width: 786px) {
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    content: "next";
+    /* font-size: 14px !important; */
+    display: none !important;
+  }
+}
